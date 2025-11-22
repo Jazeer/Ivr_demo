@@ -74,3 +74,8 @@ https://<your-ngrok-url>/ivr/entry
 ```
 
 ---
+
+## 📝 License
+This project is not licensed for external use.
+
+------
