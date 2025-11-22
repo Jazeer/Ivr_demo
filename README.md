@@ -1,12 +1,4 @@
-Perfect — here is a **clean, simple, short, professional README.md** (Option A), exactly suitable for your GitHub repo.
 
-You can copy–paste this directly into your `README.md` file.
-
----
-
-# ✅ **Minimal, Clean README.md (Option A)**
-
-````markdown
 # InspireWorks IVR Demo (Plivo + Node.js)
 
 This is a simple 2-level IVR demo built using **Node.js**, **Express**, and the **Plivo Voice API**.  
@@ -79,17 +71,6 @@ Update your Plivo **Answer URL**:
 
 ```
 https://<your-ngrok-url>/ivr/entry
-```
-
----
-
-## 📞 Optional: Trigger Outbound Call
-
-```bash
-POST /trigger-outbound
-{
-  "to": "<destination-number>"
-}
 ```
 
 ---
