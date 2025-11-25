@@ -1,5 +1,5 @@
 
-# InspireWorks IVR Demo (Plivo + Node.js)
+# IVR Demo (Plivo + Node.js)
 
 This is a simple 2-level IVR demo built using **Node.js**, **Express**, and the **Plivo Voice API**.  
 It demonstrates basic IVR capabilities including DTMF input, branching logic, and call forwarding.
